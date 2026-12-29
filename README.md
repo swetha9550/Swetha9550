@@ -6,8 +6,6 @@
   Passionate about technology, programming, and software development. I have foundational knowledge of Python, SQL, HTML, and CSS. I enjoy exploring new technologies, solving problems, and building practical projects. I am a fast learner, eager to improve my technical skills and contribute to real-world projects.
 </p>
 
----
-
 ### 👩‍💻 About Me
 
 - 🎓 B.Tech Computer Science and Engineering Graduate from Avanthi Institute of Engineering and Technology.
@@ -15,8 +13,6 @@
 - 💻 Interested in **Python, SQL, Software Development, and Emerging Technologies**.
 - 🚀 Always exploring new technologies and improving my programming skills.
 - 📫 Reach me at: **pyllaswethareddy@gmail.com**
-
----
 
 ### 🤝 Connect with Me
 
@@ -28,8 +24,6 @@
     <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
-
----
 
 ### 🛠️ Languages and Tools
 
@@ -48,9 +42,6 @@
   </a>
 </p>
 
----
-
 <p align="center">
   <i>"Always learning, always growing, and always building."</i> ✨
 </p>
----
