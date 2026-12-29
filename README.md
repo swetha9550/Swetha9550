@@ -1,13 +1,11 @@
 <h1 align="center">Hi, I'm Pylla Swetha</h1>
-<h3 align="center">I am a motivated and dedicated BTech Computer Science and Engineering student at Avanthi Institute of Engineering and Technology, with a strong passion for building a career in the software industry. I have a solid foundation in programming languages like Python, C, and HTML, and I am constantly exploring new technologies to expand my skill set.</h3>
+<h3 align="center">I am a motivated and dedicated BTech Computer Science and Engineering student at Avanthi Institute of Engineering and Technology, with a strong passion for building a career in the software industry. I have a solid foundation in programming languages like Python, and HTML, and I am constantly exploring new technologies to expand my skill set.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=swetha9550&label=Profile%20views&color=0e75b6&style=flat" alt="swetha9550" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=swetha9550" alt="swetha9550" /></a> </p>
 
-- I’m currently working on **Ai language tutor**
-
-- 🌱 I’m currently learning **Python, AI,ML**
+- 🌱 I’m currently learning **Python full stack programming**
 
 - 📫 How to reach me **pyllaswethareddy@gmail.com**
 
