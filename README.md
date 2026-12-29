@@ -50,18 +50,16 @@
 
 ---
 
+---
+
 ### 📊 GitHub Statistics
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=swetha9550&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
 </p>
 
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=swetha9550" alt="GitHub Trophies"/>
-</p>
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=swetha9550&show_icons=true&theme=default" alt="GitHub Stats"/>
+<p>
+  <img src="https://github-stats-extended.vercel.app/api?username=swetha9550&show_icons=true&theme=default" alt="GitHub Stats"/>
 </p>
 
 ---
@@ -69,3 +67,4 @@
 <p align="center">
   <i>"Always learning, always growing, and always building."</i> ✨
 </p>
+---
